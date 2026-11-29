@@ -19,7 +19,7 @@ GROUP   = "@driftautolike"
 TOKEN_CACHE = {}
 app = Flask(__name__)
 
-KEY_LIMIT = 999999999999999
+KEY_LIMIT = 999
 tracker = defaultdict(lambda: [0, time.time()])
 liked_cache = defaultdict(set)
 
